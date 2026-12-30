@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery · Rockstar Games</title>
+  <meta name="description" content="Discover Rockstar games, watch trailers, explore the Newswire archive and download game artwork.">
+  <link rel="icon" href="images/icon1.jpg">
+  <link rel="preload" as="font" type="font/woff2" href="fonts/inter-latin-wght-normal.woff2" crossorigin>
+  
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="offline-art.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body data-page="gallery">
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="header"></header>
+  <main class="wrap" id="main">
+    <div class="page-heading">
+      <h1>Gallery</h1>
+      <button class="pill dark heading-link" type="button" data-downloads aria-haspopup="dialog"><span data-icon="download"></span>Downloads</button>
+    </div>
+    <div class="media-filters"><label>Game <select id="game-filter"></select></label><label>Media <select id="kind-filter"><option value="all">All media</option><option value="picture">Pictures</option><option value="video">Videos</option></select></label></div>
+    <section id="gallery" class="gallery" aria-label="Wallpapers and stills" aria-live="polite"></section>
+    <dialog id="lightbox" class="viewer" aria-labelledby="image-title">
+      <div class="modal-head">
+        <div><small id="image-game"></small><h2 id="image-title"></h2></div>
+        <button class="circle" data-close aria-label="Close image" data-icon="close" autofocus></button>
+      </div>
+      <div class="photo-stage">
+        <img id="photo" alt="">
+        <button class="circle" data-photo="-1" aria-label="Previous image" data-icon="prev"></button>
+        <button class="circle" data-photo="1" aria-label="Next image" data-icon="next"></button>
+      </div>
+      <div class="modal-foot">
+        <span id="dimensions" role="status"></span>
+        <div class="actions">
+          <button id="export" class="pill quiet" hidden>Save 4K PNG</button>
+          <a id="original" class="pill light" download><span data-icon="download"></span>Download original</a>
+        </div>
+      </div>
+    </dialog>
+    <noscript>Enable JavaScript for the interactive showcase or visit <a href="https://www.rockstargames.com/" target="_blank" rel="noopener noreferrer">Rockstar Games</a>.</noscript>
+  </main>
+  <footer></footer>
+  <dialog id="movie" class="viewer" aria-labelledby="movie-title">
+    <div class="modal-head">
+      <h2 id="movie-title"></h2>
+      <button class="circle" data-close aria-label="Close video" data-icon="close" autofocus></button>
+    </div>
+    <video id="movie-player" controls playsinline preload="none"></video>
+    <div class="modal-foot">
+      <a id="movie-site" class="tool" target="_blank" rel="noopener noreferrer"></a>
+      <a id="more-videos" class="tool" href="videos.html">View playlist</a>
+    </div>
+  </dialog>
+  <div id="notice" role="status" hidden></div>
+</body>
+</html>

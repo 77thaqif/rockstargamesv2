@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rockstar Games</title>
+  <meta name="description" content="Discover Rockstar games, watch trailers, explore the Newswire archive and download game artwork.">
+  <link rel="icon" href="images/icon1.jpg">
+  <link rel="preload" as="font" type="font/woff2" href="fonts/inter-latin-wght-normal.woff2" crossorigin>
+  <link rel="preload" as="image" href="art/gta-vi.png">
+  <link rel="preload" as="image" href="art/vi.webp">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body data-page="index">
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="header"></header>
+  <main class="wrap" id="main">
+    <div class="page-heading">
+      <div><p class="home-eyebrow">THE WORLDS OF ROCKSTAR</p><h1>Rockstar Games</h1></div>
+      <div class="heading-actions">
+        <button type="button" class="pill" id="replay" aria-haspopup="dialog" title="Play the cinematic intro with sound"><span data-icon="play"></span>Play intro</button>
+        <a class="pill dark heading-link" href="games.html"><span data-icon="bag"></span>Explore games</a>
+      </div>
+    </div>
+    <section class="hero" id="spotlight" aria-label="Game spotlight" aria-roledescription="carousel">
+      <div id="hero-art"></div>
+      <div id="hero-content" aria-live="polite" aria-atomic="true"></div>
+      <div class="hero-dots" aria-label="Choose a game"></div>
+      <div class="hero-arrows">
+        <button type="button" class="circle" data-step="-1" aria-label="Previous game" data-icon="prev"></button>
+        <button type="button" class="circle" data-step="1" aria-label="Next game" data-icon="next"></button>
+      </div>
+    </section>
+    <section class="block" aria-labelledby="featured-games">
+      <div class="section-heading"><h2 id="featured-games">Featured Games</h2><a class="text-link" href="games.html">View all games</a></div>
+      <div class="covers" id="games-grid"></div>
+    </section>
+    <section class="block" aria-labelledby="home-news">
+      <div class="section-heading"><h2 id="home-news">Newswire</h2><a class="text-link" href="newswire.html">View all stories</a></div>
+      <div class="stories" id="stories"></div>
+    </section>
+    <noscript>Enable JavaScript for the interactive showcase or visit <a href="https://www.rockstargames.com/" target="_blank" rel="noopener noreferrer">Rockstar Games</a>.</noscript>
+  </main>
+  <footer></footer>
+<dialog id="intro" aria-label="Rockstar Games presents"><div class="logo-intro"><img src="images/icon1.jpg" alt="Rockstar Games"><p>ROCKSTAR GAMES PRESENTS</p></div><button class="intro-control intro-skip" data-close>Skip intro</button></dialog>
+  <dialog id="movie" class="viewer" aria-labelledby="movie-title">
+    <div class="modal-head">
+      <h2 id="movie-title"></h2>
+      <button class="circle" data-close aria-label="Close video" data-icon="close" autofocus></button>
+    </div>
+    <video id="movie-player" controls playsinline preload="none"></video>
+    <div class="modal-foot">
+      <a id="movie-site" class="tool" target="_blank" rel="noopener noreferrer"></a>
+      <a id="more-videos" class="tool" href="videos.html">View playlist</a>
+    </div>
+  </dialog>
+  <div id="notice" role="status" hidden></div>
+</body>
+</html>

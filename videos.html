@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Videos · Rockstar Games</title>
+  <meta name="description" content="Discover Rockstar games, watch trailers, explore the Newswire archive and download game artwork.">
+  <link rel="icon" href="images/icon1.jpg">
+  <link rel="preload" as="font" type="font/woff2" href="fonts/inter-latin-wght-normal.woff2" crossorigin>
+  
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body data-page="videos">
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="header"></header>
+  <main class="wrap" id="main">
+    <div class="page-heading">
+      <h1>Videos</h1>
+      <a class="pill dark heading-link" aria-label="All Rockstar videos" title="All Rockstar videos" href="https://www.rockstargames.com/videos" target="_blank" rel="noopener noreferrer"><span data-icon="video"></span>All Rockstar videos</a>
+    </div>
+    <div class="theatre">
+      <section aria-label="Selected trailer">
+        <div class="screen" id="screen">
+          <video id="player" playsinline controls preload="metadata"></video>
+        </div>
+        <div class="media-tools">
+          <button id="wide" class="tool" aria-pressed="false"><span data-icon="wide"></span>Letterbox</button>
+          <button id="cinema" class="tool"><span data-icon="expand"></span>Cinema mode</button>
+          <a id="source" class="tool" target="_blank" rel="noopener noreferrer"></a>
+        </div>
+        <h2 id="now" aria-live="polite"></h2>
+        <div class="chapters" role="group" aria-label="Jump to chapter"></div>
+        <p class="media-error" role="status"></p>
+      </section>
+      <aside><h2>Playlist</h2><div id="playlist"></div></aside>
+    </div>
+    <section class="block">
+      <div class="section-heading"><h2>More trailers</h2></div>
+      <div id="external-videos" class="pair"></div>
+    </section>
+    <noscript>Enable JavaScript for the interactive showcase or visit <a href="https://www.rockstargames.com/" target="_blank" rel="noopener noreferrer">Rockstar Games</a>.</noscript>
+  </main>
+  <footer></footer>
+  <dialog id="movie" class="viewer" aria-labelledby="movie-title">
+    <div class="modal-head">
+      <h2 id="movie-title"></h2>
+      <button class="circle" data-close aria-label="Close video" data-icon="close" autofocus></button>
+    </div>
+    <video id="movie-player" controls playsinline preload="none"></video>
+    <div class="modal-foot">
+      <a id="movie-site" class="tool" target="_blank" rel="noopener noreferrer"></a>
+      <a id="more-videos" class="tool" href="videos.html">View playlist</a>
+    </div>
+  </dialog>
+  <div id="notice" role="status" hidden></div>
+</body>
+</html>

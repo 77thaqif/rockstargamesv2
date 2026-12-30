@@ -1,0 +1,1 @@
+Rockstar Games V4 — unofficial student showcase. Extract all files and open index.html. Music starts using the music button. External purchases are handled by official retailers. GTA V uses GTA Online promotional imagery. News articles are short custom features, not live news. Browser testing was blocked in the creation environment.
